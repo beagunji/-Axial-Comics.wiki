@@ -79,9 +79,9 @@
 # 12- Restrições:
 
 * Não será tolerado o download indevido de um gibi ou quadrinho, sendo sujeito a multa, perante a lei do artigo 184, do Código Penal: Violar direitos de autor e os que lhe são conexos.
-* Não poderá existir inconsistências na comunicação de sistemas
-* Necessidade de autorizações de empresas para a venda dos gibis e quadrinhos
-* Grande divulgação do software
+* Não poderá existir inconsistências na comunicação de sistemas.
+* Necessidade de autorizações de empresas para a venda dos gibis e quadrinhos.
+* Grande divulgação do software.
 
 # 13- Grupo de Entregas:
 
