@@ -91,3 +91,5 @@
 * Máxima segurança para os dados dos clientes.
 * Traduções dos Gibis e quadrinhos em diversos idiomas.
 
+![Axial Comics](https://user-images.githubusercontent.com/110856820/185771116-e560455f-c0b3-42c6-a1bf-83603e05d832.png)
+
