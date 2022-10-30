@@ -1,0 +1,1 @@
+Diagrama de sequência inicial de dois casos de uso do sistema.
